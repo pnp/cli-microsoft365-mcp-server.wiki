@@ -6,8 +6,8 @@ Are you interested in how it works? Check out the 🎬 [Getting started with CLI
 
 ## 📃 Resources 
 
-- [1. Scenarios](https://github.com/pnp/cli-microsoft365-mcp-server/wiki/1.-Scenarios)
-- [2. Technical Guide](https://github.com/pnp/cli-microsoft365-mcp-server/wiki/2.-Technical-Guide)
+- [1. Scenarios](https://github.com/pnp/cli-microsoft365-mcp-server/wiki/1.-Scenarios) - check out some of the use cases of this MCP server
+- [2. Technical Guide](https://github.com/pnp/cli-microsoft365-mcp-server/wiki/2.-Technical-Guide) - interested in how some parts of this project work under the covers?
 - [3. Marketing Resources](https://github.com/pnp/cli-microsoft365-mcp-server/wiki/3.-Marketing-Resources)
 
 ## 🤩 Power of the community
